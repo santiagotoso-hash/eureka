@@ -1,0 +1,28 @@
+body {
+  background-color: rgb(249, 201, 255);
+}
+
+.encabezado {
+  display: flex;
+  align-items: flex-start;   /* centra verticalmente */
+  gap: 20px;             /* espacio entre imagen y texto */
+}
+
+.img-header {
+  width: 120px;
+  height: auto;
+}
+
+.menu {
+  display: flex;
+  gap: 20px; /* espacio entre links */
+  list-style: none;
+}
+
+
+
+
+
+
+
+
